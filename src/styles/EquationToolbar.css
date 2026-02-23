@@ -1,0 +1,180 @@
+/* Unified Equation Toolbar Styles */
+.equation-toolbar {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 12px;
+  margin: 15px 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.math-toolbar {
+  background: #f8f9fa;
+  border-left: 3px solid #4a90e2;
+}
+
+.chemistry-toolbar {
+  background: #f8f9fa;
+  border-left: 3px solid #e67e22;
+}
+
+.toolbar-header {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #495057;
+}
+
+.toolbar-header h3 {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.toolbar-hint {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.toolbar-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toolbar-category {
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.category-header {
+  width: 100%;
+  padding: 8px 12px;
+  background: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #495057;
+  transition: all 0.15s ease;
+}
+
+.category-header:hover {
+  background: #f8f9fa;
+}
+
+.category-header.active {
+  background: #e9ecef;
+  color: #212529;
+}
+
+.chemistry-toolbar .category-header.active {
+  color: #212529;
+}
+
+.toggle-icon {
+  font-size: 10px;
+  transition: transform 0.2s ease;
+}
+
+.category-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 6px;
+  padding: 10px;
+  background: #fefefe;
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+.symbol-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 6px;
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-height: 55px;
+}
+
+.symbol-button:hover {
+  background: #f8f9fa;
+  border-color: #4a90e2;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chemistry-toolbar .symbol-button:hover {
+  border-color: #e67e22;
+}
+
+.symbol-button:active {
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+.symbol-display {
+  font-size: 18px;
+  font-weight: 500;
+  color: #212529;
+  margin-bottom: 4px;
+  font-family: "KaTeX_Main", "Times New Roman", serif;
+}
+
+.symbol-label {
+  font-size: 10px;
+  color: #6c757d;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .equation-toolbar {
+    padding: 10px;
+  }
+
+  .category-items {
+    grid-template-columns: repeat(auto-fill, minmax(75px, 1fr));
+    gap: 5px;
+    padding: 8px;
+  }
+
+  .symbol-button {
+    min-height: 50px;
+    padding: 6px 4px;
+  }
+
+  .symbol-display {
+    font-size: 16px;
+  }
+
+  .symbol-label {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-items {
+    grid-template-columns: repeat(auto-fill, minmax(65px, 1fr));
+  }
+}

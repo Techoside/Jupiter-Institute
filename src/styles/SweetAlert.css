@@ -1,0 +1,190 @@
+/* SweetAlert2 Custom Styles */
+/* Add custom styling for SweetAlert2 to match your app's theme */
+
+.swal2-popup {
+  border-radius: 12px !important;
+  font-family: 'Inter', 'Arial', sans-serif !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+.swal2-title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: #1f2937 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.swal2-content {
+  font-size: 1rem !important;
+  color: #4b5563 !important;
+  line-height: 1.6 !important;
+}
+
+.swal2-icon {
+  border: none !important;
+  margin: 1rem auto 1.5rem !important;
+}
+
+.swal2-icon.swal2-success {
+  color: #10b981 !important;
+}
+
+.swal2-icon.swal2-error {
+  color: #ef4444 !important;
+}
+
+.swal2-icon.swal2-warning {
+  color: #f59e0b !important;
+}
+
+.swal2-icon.swal2-info {
+  color: #3b82f6 !important;
+}
+
+.swal2-icon.swal2-question {
+  color: #8b5cf6 !important;
+}
+
+/* Button Styling */
+.swal2-confirm {
+  background-color: #3b82f6 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 500 !important;
+  font-size: 0.875rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.swal2-confirm:hover {
+  background-color: #2563eb !important;
+  transform: translateY(-1px) !important;
+}
+
+.swal2-cancel {
+  background-color: #6b7280 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 500 !important;
+  font-size: 0.875rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.swal2-cancel:hover {
+  background-color: #4b5563 !important;
+  transform: translateY(-1px) !important;
+}
+
+.swal2-deny {
+  background-color: #ef4444 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 500 !important;
+  font-size: 0.875rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.swal2-deny:hover {
+  background-color: #dc2626 !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Success specific styling */
+.swal2-popup.swal2-icon-success .swal2-confirm {
+  background-color: #10b981 !important;
+}
+
+.swal2-popup.swal2-icon-success .swal2-confirm:hover {
+  background-color: #059669 !important;
+}
+
+/* Error specific styling */
+.swal2-popup.swal2-icon-error .swal2-confirm {
+  background-color: #ef4444 !important;
+}
+
+.swal2-popup.swal2-icon-error .swal2-confirm:hover {
+  background-color: #dc2626 !important;
+}
+
+/* Warning specific styling */
+.swal2-popup.swal2-icon-warning .swal2-confirm {
+  background-color: #f59e0b !important;
+}
+
+.swal2-popup.swal2-icon-warning .swal2-confirm:hover {
+  background-color: #d97706 !important;
+}
+
+/* Timer progress bar */
+.swal2-timer-progress-bar {
+  background: rgba(59, 130, 246, 0.8) !important;
+}
+
+/* Loading spinner customization */
+.swal2-loading .swal2-confirm {
+  background-color: transparent !important;
+}
+
+.swal2-loader {
+  border-color: #3b82f6 transparent #3b82f6 transparent !important;
+}
+
+/* Toast positioning */
+.swal2-toast-wrapper .swal2-popup {
+  margin: 0.5rem !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1) !important;
+}
+
+.swal2-toast .swal2-title {
+  font-size: 0.875rem !important;
+  margin: 0 !important;
+}
+
+/* Dark mode support (if your app has dark mode) */
+@media (prefers-color-scheme: dark) {
+  .swal2-popup {
+    background-color: #1f2937 !important;
+    color: #f3f4f6 !important;
+  }
+
+  .swal2-title {
+    color: #f9fafb !important;
+  }
+
+  .swal2-content {
+    color: #d1d5db !important;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .swal2-popup {
+    width: 90% !important;
+    margin: 0 auto !important;
+    font-size: 0.9rem !important;
+  }
+
+  .swal2-title {
+    font-size: 1.25rem !important;
+  }
+
+  .swal2-content {
+    font-size: 0.875rem !important;
+  }
+
+  .swal2-actions {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+
+  .swal2-confirm,
+  .swal2-cancel,
+  .swal2-deny {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}
