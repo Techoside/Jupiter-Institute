@@ -472,19 +472,7 @@ function AddQuestionNew() {
         newErrors.optionDEng = "English Option D is required";
       }
 
-      // Hindi options validation
-      if (!formData.optionAHindi.trim()) {
-        newErrors.optionAHindi = "Hindi Option A is required";
-      }
-      if (!formData.optionBHindi.trim()) {
-        newErrors.optionBHindi = "Hindi Option B is required";
-      }
-      if (!formData.optionCHindi.trim()) {
-        newErrors.optionCHindi = "Hindi Option C is required";
-      }
-      if (!formData.optionDHindi.trim()) {
-        newErrors.optionDHindi = "Hindi Option D is required";
-      }
+      // Hindi options are now optional - no validation needed
 
       // Correct answer validation
       if (formData.questionType === "SINGLE_CORRECT" && !formData.correctAnswer) {
@@ -500,10 +488,7 @@ function AddQuestionNew() {
       }
     }
 
-    // Hindi question validation
-    if (!formData.questionHindi.trim()) {
-      newErrors.questionHindi = "Hindi question text is required";
-    }
+    // Hindi question is now optional - no validation needed
 
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;

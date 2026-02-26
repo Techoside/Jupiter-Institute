@@ -286,9 +286,7 @@ function EditQuestion() {
     if (!formData.questionEng.trim()) {
       newErrors.questionEng = "English question text is required";
     }
-    if (!formData.questionHindi.trim()) {
-      newErrors.questionHindi = "Hindi question text is required";
-    }
+    // Hindi question is now optional - no validation needed
 
     if (!formData.marks || formData.marks <= 0) {
       newErrors.marks = "Marks are required and must be greater than 0";
@@ -307,9 +305,7 @@ function EditQuestion() {
         if (!option.option_en.trim()) {
           newErrors[`option_${index}_en`] = `Option ${option.key} (English) is required`;
         }
-        if (!option.option_hi.trim()) {
-          newErrors[`option_${index}_hi`] = `Option ${option.key} (Hindi) is required`;
-        }
+        // Hindi options are now optional - no validation needed
       });
 
       if (formData.options.length < 2) {

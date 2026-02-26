@@ -246,6 +246,11 @@ function ViewQuestions() {
     navigate(`/admin/test-series/${seriesId}/section/${sectionId}/edit-question/${questionId}`);
   };
 
+  // Check if any question has Hindi content
+  const hasHindiContent = questions.some(
+    (q) => q.question_hi || q.questionHindi
+  );
+
   if (isLoading) {
     return (
       <div className="view-questions">
@@ -266,21 +271,23 @@ function ViewQuestions() {
           </p>
           <small>{questions.length} question(s) in this section</small>
 
-          {/* Language Toggle for Viewing Questions */}
-          <div className="view-language-toggle">
-            <button
-              className={viewLanguage === "english" ? "active" : ""}
-              onClick={() => setViewLanguage("english")}
-            >
-              English
-            </button>
-            <button
-              className={viewLanguage === "hindi" ? "active" : ""}
-              onClick={() => setViewLanguage("hindi")}
-            >
-              हिंदी
-            </button>
-          </div>
+          {/* Language Toggle for Viewing Questions - Only show if Hindi content exists */}
+          {hasHindiContent && (
+            <div className="view-language-toggle">
+              <button
+                className={viewLanguage === "english" ? "active" : ""}
+                onClick={() => setViewLanguage("english")}
+              >
+                English
+              </button>
+              <button
+                className={viewLanguage === "hindi" ? "active" : ""}
+                onClick={() => setViewLanguage("hindi")}
+              >
+                हिंदी
+              </button>
+            </div>
+          )}
         </div>
         <div className="header-actions">
           <button
